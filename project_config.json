@@ -1,0 +1,31 @@
+{
+  "seed": 2026,
+  "output": "outputs",
+  "job_count": 12,
+  "planning_horizon": 720.0,
+  "due_date_start": 550.0,
+  "iterations": 600,
+  "restarts": 1,
+  "local_search_rounds": 3,
+  "use_gaps": true,
+  "enforce_horizon": false,
+  "robustness_seed_count": 5,
+  "robustness_iterations": 600,
+  "robustness_restarts": 1,
+  "sensitivity_iterations": 300,
+  "ablation_iterations": 250,
+  "scale_iterations": 180,
+  "scale_seed_count": 2,
+  "weight_iterations": 250,
+  "public_iterations": 300,
+  "public_restarts": 1,
+  "public_benchmark": true,
+  "objective_weights": {
+    "total_tardiness": 10.0,
+    "makespan": 0.5,
+    "total_flow_time": 0.15,
+    "total_setup_time": 0.1,
+    "overtime": 8.0,
+    "capacity_overload": 12.0
+  }
+}

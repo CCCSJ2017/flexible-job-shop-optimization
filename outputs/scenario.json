@@ -1,0 +1,1094 @@
+{
+  "name": "VMC flexible job-shop actuator cell",
+  "horizon": 720.0,
+  "seed": 2026,
+  "jobs": [
+    {
+      "job_id": "J01",
+      "product_family": "A",
+      "release_time": 0.0,
+      "due_date": 550.0,
+      "operations": [
+        {
+          "operation_id": "J01-O01",
+          "job_id": "J01",
+          "sequence": 1,
+          "operation_name": "Cut blank",
+          "family": "A",
+          "processing_times": {
+            "M03": 20.33,
+            "M01": 28.07
+          }
+        },
+        {
+          "operation_id": "J01-O02",
+          "job_id": "J01",
+          "sequence": 2,
+          "operation_name": "Rough mill",
+          "family": "A",
+          "processing_times": {
+            "M01": 32.91,
+            "M02": 29.04
+          }
+        },
+        {
+          "operation_id": "J01-O03",
+          "job_id": "J01",
+          "sequence": 3,
+          "operation_name": "Finish mill",
+          "family": "A",
+          "processing_times": {
+            "M01": 26.13,
+            "M02": 23.23
+          }
+        },
+        {
+          "operation_id": "J01-O04",
+          "job_id": "J01",
+          "sequence": 4,
+          "operation_name": "Drill and tap",
+          "family": "A",
+          "processing_times": {
+            "M01": 19.36,
+            "M02": 21.29
+          }
+        },
+        {
+          "operation_id": "J01-O05",
+          "job_id": "J01",
+          "sequence": 5,
+          "operation_name": "Grind surface",
+          "family": "A",
+          "processing_times": {
+            "M04": 26.13
+          }
+        },
+        {
+          "operation_id": "J01-O06",
+          "job_id": "J01",
+          "sequence": 6,
+          "operation_name": "Assemble",
+          "family": "A",
+          "processing_times": {
+            "M05": 30.0,
+            "M06": 42.59
+          }
+        },
+        {
+          "operation_id": "J01-O07",
+          "job_id": "J01",
+          "sequence": 7,
+          "operation_name": "Final inspect",
+          "family": "A",
+          "processing_times": {
+            "M06": 15.49
+          }
+        }
+      ]
+    },
+    {
+      "job_id": "J02",
+      "product_family": "B",
+      "release_time": 8.0,
+      "due_date": 570.0,
+      "operations": [
+        {
+          "operation_id": "J02-O01",
+          "job_id": "J02",
+          "sequence": 1,
+          "operation_name": "Cut blank",
+          "family": "B",
+          "processing_times": {
+            "M03": 23.85,
+            "M01": 32.93
+          }
+        },
+        {
+          "operation_id": "J02-O02",
+          "job_id": "J02",
+          "sequence": 2,
+          "operation_name": "Rough mill",
+          "family": "B",
+          "processing_times": {
+            "M01": 38.61,
+            "M02": 34.07
+          }
+        },
+        {
+          "operation_id": "J02-O03",
+          "job_id": "J02",
+          "sequence": 3,
+          "operation_name": "Finish mill",
+          "family": "B",
+          "processing_times": {
+            "M01": 30.66,
+            "M02": 27.26
+          }
+        },
+        {
+          "operation_id": "J02-O04",
+          "job_id": "J02",
+          "sequence": 4,
+          "operation_name": "Drill and tap",
+          "family": "B",
+          "processing_times": {
+            "M01": 22.71,
+            "M02": 24.98
+          }
+        },
+        {
+          "operation_id": "J02-O05",
+          "job_id": "J02",
+          "sequence": 5,
+          "operation_name": "Grind surface",
+          "family": "B",
+          "processing_times": {
+            "M04": 30.66
+          }
+        },
+        {
+          "operation_id": "J02-O06",
+          "job_id": "J02",
+          "sequence": 6,
+          "operation_name": "Assemble",
+          "family": "B",
+          "processing_times": {
+            "M05": 35.21,
+            "M06": 49.97
+          }
+        },
+        {
+          "operation_id": "J02-O07",
+          "job_id": "J02",
+          "sequence": 7,
+          "operation_name": "Final inspect",
+          "family": "B",
+          "processing_times": {
+            "M06": 18.17
+          }
+        }
+      ]
+    },
+    {
+      "job_id": "J03",
+      "product_family": "C",
+      "release_time": 16.0,
+      "due_date": 580.0,
+      "operations": [
+        {
+          "operation_id": "J03-O01",
+          "job_id": "J03",
+          "sequence": 1,
+          "operation_name": "Cut blank",
+          "family": "C",
+          "processing_times": {
+            "M03": 22.19,
+            "M01": 30.64
+          }
+        },
+        {
+          "operation_id": "J03-O02",
+          "job_id": "J03",
+          "sequence": 2,
+          "operation_name": "Rough mill",
+          "family": "C",
+          "processing_times": {
+            "M01": 35.92,
+            "M02": 31.7
+          }
+        },
+        {
+          "operation_id": "J03-O03",
+          "job_id": "J03",
+          "sequence": 3,
+          "operation_name": "Finish mill",
+          "family": "C",
+          "processing_times": {
+            "M01": 28.53,
+            "M02": 25.36
+          }
+        },
+        {
+          "operation_id": "J03-O04",
+          "job_id": "J03",
+          "sequence": 4,
+          "operation_name": "Drill and tap",
+          "family": "C",
+          "processing_times": {
+            "M01": 21.13,
+            "M02": 23.24
+          }
+        },
+        {
+          "operation_id": "J03-O05",
+          "job_id": "J03",
+          "sequence": 5,
+          "operation_name": "Grind surface",
+          "family": "C",
+          "processing_times": {
+            "M04": 28.53
+          }
+        },
+        {
+          "operation_id": "J03-O06",
+          "job_id": "J03",
+          "sequence": 6,
+          "operation_name": "Assemble",
+          "family": "C",
+          "processing_times": {
+            "M05": 32.75,
+            "M06": 46.49
+          }
+        },
+        {
+          "operation_id": "J03-O07",
+          "job_id": "J03",
+          "sequence": 7,
+          "operation_name": "Final inspect",
+          "family": "C",
+          "processing_times": {
+            "M06": 16.9
+          }
+        }
+      ]
+    },
+    {
+      "job_id": "J04",
+      "product_family": "A",
+      "release_time": 0.0,
+      "due_date": 595.0,
+      "operations": [
+        {
+          "operation_id": "J04-O01",
+          "job_id": "J04",
+          "sequence": 1,
+          "operation_name": "Cut blank",
+          "family": "A",
+          "processing_times": {
+            "M03": 20.73,
+            "M01": 28.62
+          }
+        },
+        {
+          "operation_id": "J04-O02",
+          "job_id": "J04",
+          "sequence": 2,
+          "operation_name": "Rough mill",
+          "family": "A",
+          "processing_times": {
+            "M01": 33.56,
+            "M02": 29.61
+          }
+        },
+        {
+          "operation_id": "J04-O03",
+          "job_id": "J04",
+          "sequence": 3,
+          "operation_name": "Finish mill",
+          "family": "A",
+          "processing_times": {
+            "M01": 26.65,
+            "M02": 23.69
+          }
+        },
+        {
+          "operation_id": "J04-O04",
+          "job_id": "J04",
+          "sequence": 4,
+          "operation_name": "Drill and tap",
+          "family": "A",
+          "processing_times": {
+            "M01": 19.74,
+            "M02": 21.72
+          }
+        },
+        {
+          "operation_id": "J04-O05",
+          "job_id": "J04",
+          "sequence": 5,
+          "operation_name": "Grind surface",
+          "family": "A",
+          "processing_times": {
+            "M04": 26.65
+          }
+        },
+        {
+          "operation_id": "J04-O06",
+          "job_id": "J04",
+          "sequence": 6,
+          "operation_name": "Assemble",
+          "family": "A",
+          "processing_times": {
+            "M05": 30.6,
+            "M06": 43.43
+          }
+        },
+        {
+          "operation_id": "J04-O07",
+          "job_id": "J04",
+          "sequence": 7,
+          "operation_name": "Final inspect",
+          "family": "A",
+          "processing_times": {
+            "M06": 15.79
+          }
+        }
+      ]
+    },
+    {
+      "job_id": "J05",
+      "product_family": "B",
+      "release_time": 8.0,
+      "due_date": 615.0,
+      "operations": [
+        {
+          "operation_id": "J05-O01",
+          "job_id": "J05",
+          "sequence": 1,
+          "operation_name": "Cut blank",
+          "family": "B",
+          "processing_times": {
+            "M03": 23.18,
+            "M01": 32.01
+          }
+        },
+        {
+          "operation_id": "J05-O02",
+          "job_id": "J05",
+          "sequence": 2,
+          "operation_name": "Rough mill",
+          "family": "B",
+          "processing_times": {
+            "M01": 37.53,
+            "M02": 33.11
+          }
+        },
+        {
+          "operation_id": "J05-O03",
+          "job_id": "J05",
+          "sequence": 3,
+          "operation_name": "Finish mill",
+          "family": "B",
+          "processing_times": {
+            "M01": 29.8,
+            "M02": 26.49
+          }
+        },
+        {
+          "operation_id": "J05-O04",
+          "job_id": "J05",
+          "sequence": 4,
+          "operation_name": "Drill and tap",
+          "family": "B",
+          "processing_times": {
+            "M01": 22.08,
+            "M02": 24.28
+          }
+        },
+        {
+          "operation_id": "J05-O05",
+          "job_id": "J05",
+          "sequence": 5,
+          "operation_name": "Grind surface",
+          "family": "B",
+          "processing_times": {
+            "M04": 29.8
+          }
+        },
+        {
+          "operation_id": "J05-O06",
+          "job_id": "J05",
+          "sequence": 6,
+          "operation_name": "Assemble",
+          "family": "B",
+          "processing_times": {
+            "M05": 34.22,
+            "M06": 48.57
+          }
+        },
+        {
+          "operation_id": "J05-O07",
+          "job_id": "J05",
+          "sequence": 7,
+          "operation_name": "Final inspect",
+          "family": "B",
+          "processing_times": {
+            "M06": 17.66
+          }
+        }
+      ]
+    },
+    {
+      "job_id": "J06",
+      "product_family": "C",
+      "release_time": 16.0,
+      "due_date": 625.0,
+      "operations": [
+        {
+          "operation_id": "J06-O01",
+          "job_id": "J06",
+          "sequence": 1,
+          "operation_name": "Cut blank",
+          "family": "C",
+          "processing_times": {
+            "M03": 22.91,
+            "M01": 31.63
+          }
+        },
+        {
+          "operation_id": "J06-O02",
+          "job_id": "J06",
+          "sequence": 2,
+          "operation_name": "Rough mill",
+          "family": "C",
+          "processing_times": {
+            "M01": 37.09,
+            "M02": 32.72
+          }
+        },
+        {
+          "operation_id": "J06-O03",
+          "job_id": "J06",
+          "sequence": 3,
+          "operation_name": "Finish mill",
+          "family": "C",
+          "processing_times": {
+            "M01": 29.45,
+            "M02": 26.18
+          }
+        },
+        {
+          "operation_id": "J06-O04",
+          "job_id": "J06",
+          "sequence": 4,
+          "operation_name": "Drill and tap",
+          "family": "C",
+          "processing_times": {
+            "M01": 21.82,
+            "M02": 24.0
+          }
+        },
+        {
+          "operation_id": "J06-O05",
+          "job_id": "J06",
+          "sequence": 5,
+          "operation_name": "Grind surface",
+          "family": "C",
+          "processing_times": {
+            "M04": 29.45
+          }
+        },
+        {
+          "operation_id": "J06-O06",
+          "job_id": "J06",
+          "sequence": 6,
+          "operation_name": "Assemble",
+          "family": "C",
+          "processing_times": {
+            "M05": 33.81,
+            "M06": 47.99
+          }
+        },
+        {
+          "operation_id": "J06-O07",
+          "job_id": "J06",
+          "sequence": 7,
+          "operation_name": "Final inspect",
+          "family": "C",
+          "processing_times": {
+            "M06": 17.45
+          }
+        }
+      ]
+    },
+    {
+      "job_id": "J07",
+      "product_family": "A",
+      "release_time": 0.0,
+      "due_date": 640.0,
+      "operations": [
+        {
+          "operation_id": "J07-O01",
+          "job_id": "J07",
+          "sequence": 1,
+          "operation_name": "Cut blank",
+          "family": "A",
+          "processing_times": {
+            "M03": 21.85,
+            "M01": 30.17
+          }
+        },
+        {
+          "operation_id": "J07-O02",
+          "job_id": "J07",
+          "sequence": 2,
+          "operation_name": "Rough mill",
+          "family": "A",
+          "processing_times": {
+            "M01": 35.38,
+            "M02": 31.22
+          }
+        },
+        {
+          "operation_id": "J07-O03",
+          "job_id": "J07",
+          "sequence": 3,
+          "operation_name": "Finish mill",
+          "family": "A",
+          "processing_times": {
+            "M01": 28.09,
+            "M02": 24.97
+          }
+        },
+        {
+          "operation_id": "J07-O04",
+          "job_id": "J07",
+          "sequence": 4,
+          "operation_name": "Drill and tap",
+          "family": "A",
+          "processing_times": {
+            "M01": 20.81,
+            "M02": 22.89
+          }
+        },
+        {
+          "operation_id": "J07-O05",
+          "job_id": "J07",
+          "sequence": 5,
+          "operation_name": "Grind surface",
+          "family": "A",
+          "processing_times": {
+            "M04": 28.09
+          }
+        },
+        {
+          "operation_id": "J07-O06",
+          "job_id": "J07",
+          "sequence": 6,
+          "operation_name": "Assemble",
+          "family": "A",
+          "processing_times": {
+            "M05": 32.26,
+            "M06": 45.78
+          }
+        },
+        {
+          "operation_id": "J07-O07",
+          "job_id": "J07",
+          "sequence": 7,
+          "operation_name": "Final inspect",
+          "family": "A",
+          "processing_times": {
+            "M06": 16.65
+          }
+        }
+      ]
+    },
+    {
+      "job_id": "J08",
+      "product_family": "B",
+      "release_time": 8.0,
+      "due_date": 660.0,
+      "operations": [
+        {
+          "operation_id": "J08-O01",
+          "job_id": "J08",
+          "sequence": 1,
+          "operation_name": "Cut blank",
+          "family": "B",
+          "processing_times": {
+            "M03": 22.76,
+            "M01": 31.43
+          }
+        },
+        {
+          "operation_id": "J08-O02",
+          "job_id": "J08",
+          "sequence": 2,
+          "operation_name": "Rough mill",
+          "family": "B",
+          "processing_times": {
+            "M01": 36.85,
+            "M02": 32.52
+          }
+        },
+        {
+          "operation_id": "J08-O03",
+          "job_id": "J08",
+          "sequence": 3,
+          "operation_name": "Finish mill",
+          "family": "B",
+          "processing_times": {
+            "M01": 29.26,
+            "M02": 26.01
+          }
+        },
+        {
+          "operation_id": "J08-O04",
+          "job_id": "J08",
+          "sequence": 4,
+          "operation_name": "Drill and tap",
+          "family": "B",
+          "processing_times": {
+            "M01": 21.68,
+            "M02": 23.84
+          }
+        },
+        {
+          "operation_id": "J08-O05",
+          "job_id": "J08",
+          "sequence": 5,
+          "operation_name": "Grind surface",
+          "family": "B",
+          "processing_times": {
+            "M04": 29.26
+          }
+        },
+        {
+          "operation_id": "J08-O06",
+          "job_id": "J08",
+          "sequence": 6,
+          "operation_name": "Assemble",
+          "family": "B",
+          "processing_times": {
+            "M05": 33.6,
+            "M06": 47.69
+          }
+        },
+        {
+          "operation_id": "J08-O07",
+          "job_id": "J08",
+          "sequence": 7,
+          "operation_name": "Final inspect",
+          "family": "B",
+          "processing_times": {
+            "M06": 17.34
+          }
+        }
+      ]
+    },
+    {
+      "job_id": "J09",
+      "product_family": "C",
+      "release_time": 16.0,
+      "due_date": 670.0,
+      "operations": [
+        {
+          "operation_id": "J09-O01",
+          "job_id": "J09",
+          "sequence": 1,
+          "operation_name": "Cut blank",
+          "family": "C",
+          "processing_times": {
+            "M03": 22.6,
+            "M01": 31.21
+          }
+        },
+        {
+          "operation_id": "J09-O02",
+          "job_id": "J09",
+          "sequence": 2,
+          "operation_name": "Rough mill",
+          "family": "C",
+          "processing_times": {
+            "M01": 36.59,
+            "M02": 32.29
+          }
+        },
+        {
+          "operation_id": "J09-O03",
+          "job_id": "J09",
+          "sequence": 3,
+          "operation_name": "Finish mill",
+          "family": "C",
+          "processing_times": {
+            "M01": 29.06,
+            "M02": 25.83
+          }
+        },
+        {
+          "operation_id": "J09-O04",
+          "job_id": "J09",
+          "sequence": 4,
+          "operation_name": "Drill and tap",
+          "family": "C",
+          "processing_times": {
+            "M01": 21.52,
+            "M02": 23.68
+          }
+        },
+        {
+          "operation_id": "J09-O05",
+          "job_id": "J09",
+          "sequence": 5,
+          "operation_name": "Grind surface",
+          "family": "C",
+          "processing_times": {
+            "M04": 29.06
+          }
+        },
+        {
+          "operation_id": "J09-O06",
+          "job_id": "J09",
+          "sequence": 6,
+          "operation_name": "Assemble",
+          "family": "C",
+          "processing_times": {
+            "M05": 33.36,
+            "M06": 47.35
+          }
+        },
+        {
+          "operation_id": "J09-O07",
+          "job_id": "J09",
+          "sequence": 7,
+          "operation_name": "Final inspect",
+          "family": "C",
+          "processing_times": {
+            "M06": 17.22
+          }
+        }
+      ]
+    },
+    {
+      "job_id": "J10",
+      "product_family": "A",
+      "release_time": 0.0,
+      "due_date": 685.0,
+      "operations": [
+        {
+          "operation_id": "J10-O01",
+          "job_id": "J10",
+          "sequence": 1,
+          "operation_name": "Cut blank",
+          "family": "A",
+          "processing_times": {
+            "M03": 20.58,
+            "M01": 28.42
+          }
+        },
+        {
+          "operation_id": "J10-O02",
+          "job_id": "J10",
+          "sequence": 2,
+          "operation_name": "Rough mill",
+          "family": "A",
+          "processing_times": {
+            "M01": 33.31,
+            "M02": 29.39
+          }
+        },
+        {
+          "operation_id": "J10-O03",
+          "job_id": "J10",
+          "sequence": 3,
+          "operation_name": "Finish mill",
+          "family": "A",
+          "processing_times": {
+            "M01": 26.46,
+            "M02": 23.52
+          }
+        },
+        {
+          "operation_id": "J10-O04",
+          "job_id": "J10",
+          "sequence": 4,
+          "operation_name": "Drill and tap",
+          "family": "A",
+          "processing_times": {
+            "M01": 19.6,
+            "M02": 21.56
+          }
+        },
+        {
+          "operation_id": "J10-O05",
+          "job_id": "J10",
+          "sequence": 5,
+          "operation_name": "Grind surface",
+          "family": "A",
+          "processing_times": {
+            "M04": 26.46
+          }
+        },
+        {
+          "operation_id": "J10-O06",
+          "job_id": "J10",
+          "sequence": 6,
+          "operation_name": "Assemble",
+          "family": "A",
+          "processing_times": {
+            "M05": 30.37,
+            "M06": 43.11
+          }
+        },
+        {
+          "operation_id": "J10-O07",
+          "job_id": "J10",
+          "sequence": 7,
+          "operation_name": "Final inspect",
+          "family": "A",
+          "processing_times": {
+            "M06": 15.68
+          }
+        }
+      ]
+    },
+    {
+      "job_id": "J11",
+      "product_family": "B",
+      "release_time": 8.0,
+      "due_date": 705.0,
+      "operations": [
+        {
+          "operation_id": "J11-O01",
+          "job_id": "J11",
+          "sequence": 1,
+          "operation_name": "Cut blank",
+          "family": "B",
+          "processing_times": {
+            "M03": 24.62,
+            "M01": 34.0
+          }
+        },
+        {
+          "operation_id": "J11-O02",
+          "job_id": "J11",
+          "sequence": 2,
+          "operation_name": "Rough mill",
+          "family": "B",
+          "processing_times": {
+            "M01": 39.86,
+            "M02": 35.17
+          }
+        },
+        {
+          "operation_id": "J11-O03",
+          "job_id": "J11",
+          "sequence": 3,
+          "operation_name": "Finish mill",
+          "family": "B",
+          "processing_times": {
+            "M01": 31.65,
+            "M02": 28.14
+          }
+        },
+        {
+          "operation_id": "J11-O04",
+          "job_id": "J11",
+          "sequence": 4,
+          "operation_name": "Drill and tap",
+          "family": "B",
+          "processing_times": {
+            "M01": 23.45,
+            "M02": 25.79
+          }
+        },
+        {
+          "operation_id": "J11-O05",
+          "job_id": "J11",
+          "sequence": 5,
+          "operation_name": "Grind surface",
+          "family": "B",
+          "processing_times": {
+            "M04": 31.65
+          }
+        },
+        {
+          "operation_id": "J11-O06",
+          "job_id": "J11",
+          "sequence": 6,
+          "operation_name": "Assemble",
+          "family": "B",
+          "processing_times": {
+            "M05": 36.34,
+            "M06": 51.58
+          }
+        },
+        {
+          "operation_id": "J11-O07",
+          "job_id": "J11",
+          "sequence": 7,
+          "operation_name": "Final inspect",
+          "family": "B",
+          "processing_times": {
+            "M06": 18.76
+          }
+        }
+      ]
+    },
+    {
+      "job_id": "J12",
+      "product_family": "C",
+      "release_time": 16.0,
+      "due_date": 715.0,
+      "operations": [
+        {
+          "operation_id": "J12-O01",
+          "job_id": "J12",
+          "sequence": 1,
+          "operation_name": "Cut blank",
+          "family": "C",
+          "processing_times": {
+            "M03": 23.19,
+            "M01": 32.03
+          }
+        },
+        {
+          "operation_id": "J12-O02",
+          "job_id": "J12",
+          "sequence": 2,
+          "operation_name": "Rough mill",
+          "family": "C",
+          "processing_times": {
+            "M01": 37.55,
+            "M02": 33.14
+          }
+        },
+        {
+          "operation_id": "J12-O03",
+          "job_id": "J12",
+          "sequence": 3,
+          "operation_name": "Finish mill",
+          "family": "C",
+          "processing_times": {
+            "M01": 29.82,
+            "M02": 26.51
+          }
+        },
+        {
+          "operation_id": "J12-O04",
+          "job_id": "J12",
+          "sequence": 4,
+          "operation_name": "Drill and tap",
+          "family": "C",
+          "processing_times": {
+            "M01": 22.09,
+            "M02": 24.3
+          }
+        },
+        {
+          "operation_id": "J12-O05",
+          "job_id": "J12",
+          "sequence": 5,
+          "operation_name": "Grind surface",
+          "family": "C",
+          "processing_times": {
+            "M04": 29.82
+          }
+        },
+        {
+          "operation_id": "J12-O06",
+          "job_id": "J12",
+          "sequence": 6,
+          "operation_name": "Assemble",
+          "family": "C",
+          "processing_times": {
+            "M05": 34.24,
+            "M06": 48.6
+          }
+        },
+        {
+          "operation_id": "J12-O07",
+          "job_id": "J12",
+          "sequence": 7,
+          "operation_name": "Final inspect",
+          "family": "C",
+          "processing_times": {
+            "M06": 17.67
+          }
+        }
+      ]
+    }
+  ],
+  "machines": [
+    {
+      "machine_id": "M01",
+      "name": "CNC Mill A",
+      "machine_type": "milling",
+      "availability_start": 0.0,
+      "availability_end": 720.0,
+      "maintenance_windows": [
+        [
+          170.0,
+          190.0
+        ]
+      ]
+    },
+    {
+      "machine_id": "M02",
+      "name": "CNC Mill B",
+      "machine_type": "milling",
+      "availability_start": 0.0,
+      "availability_end": 720.0,
+      "maintenance_windows": [
+        [
+          250.0,
+          270.0
+        ]
+      ]
+    },
+    {
+      "machine_id": "M03",
+      "name": "Turning Center",
+      "machine_type": "turning",
+      "availability_start": 0.0,
+      "availability_end": 720.0,
+      "maintenance_windows": [
+        [
+          140.0,
+          160.0
+        ]
+      ]
+    },
+    {
+      "machine_id": "M04",
+      "name": "Surface Grinder",
+      "machine_type": "grinding",
+      "availability_start": 0.0,
+      "availability_end": 720.0,
+      "maintenance_windows": [
+        [
+          300.0,
+          320.0
+        ]
+      ]
+    },
+    {
+      "machine_id": "M05",
+      "name": "Assembly Cell",
+      "machine_type": "assembly",
+      "availability_start": 0.0,
+      "availability_end": 720.0,
+      "maintenance_windows": [
+        [
+          210.0,
+          230.0
+        ]
+      ]
+    },
+    {
+      "machine_id": "M06",
+      "name": "Inspection Cell",
+      "machine_type": "inspection",
+      "availability_start": 0.0,
+      "availability_end": 720.0,
+      "maintenance_windows": [
+        [
+          360.0,
+          380.0
+        ]
+      ]
+    }
+  ],
+  "setup_times": {
+    "A->A": 2.0,
+    "A->B": 10.0,
+    "A->C": 12.0,
+    "B->A": 12.0,
+    "B->B": 2.0,
+    "B->C": 10.0,
+    "C->A": 10.0,
+    "C->B": 12.0,
+    "C->C": 2.0
+  }
+}

@@ -1,0 +1,11 @@
+instance,seed,layout,makespan,known_makespan,reference_type,gap_vs_known_pct,objective,valid
+MK01,52026,Hybrid-SA,58.0,40.0,optimum,45.0,81.19999999999999,True
+MK02,52026,Hybrid-SA,42.0,26.0,published_upper_bound,61.53846153846154,64.5,True
+MK03,52026,Hybrid-SA,330.0,204.0,optimum,61.76470588235294,568.8,True
+MK04,52026,Hybrid-SA,148.0,60.0,optimum,146.66666666666666,237.95,True
+MK05,52026,Hybrid-SA,245.0,172.0,published_upper_bound,42.44186046511628,450.4,True
+MK06,52026,Hybrid-SA,114.0,58.0,published_upper_bound,96.55172413793103,168.6,True
+MK07,52026,Hybrid-SA,207.0,139.0,published_upper_bound,48.92086330935252,429.15,True
+MK08,52026,Hybrid-SA,646.0,523.0,optimum,23.518164435946463,1459.85,True
+MK09,52026,Hybrid-SA,519.0,307.0,optimum,69.05537459283387,1164.4499999999998,True
+MK10,52026,Hybrid-SA,380.0,197.0,published_upper_bound,92.89340101522842,858.55,True
