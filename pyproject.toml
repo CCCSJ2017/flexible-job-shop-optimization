@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "flexible-job-shop-optimization"
-version = "2.1.0"
+version = "2.2.0"
 description = "Flexible job-shop scheduling with CP-SAT validation and robust evaluation"
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.26", "pandas>=2.1", "matplotlib>=3.8", "ortools>=9.10"]

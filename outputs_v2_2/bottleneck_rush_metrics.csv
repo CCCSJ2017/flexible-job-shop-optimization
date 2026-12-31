@@ -1,0 +1,3 @@
+﻿experiment,strategy,makespan,total_tardiness,objective,common_operations,machine_changed,start_time_changed,max_abs_start_shift_min,mean_abs_start_shift_min
+bottleneck_rush_after_breakdown,EDD,1126.93,2541.8100000000013,41375.50050000001,84,3,84,454.31,273.5617
+bottleneck_rush_after_breakdown,Hybrid-SA,920.01,813.89,12505.611499999999,84,19,84,567.75,205.1235

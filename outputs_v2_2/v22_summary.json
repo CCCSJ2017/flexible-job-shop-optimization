@@ -1,0 +1,26 @@
+{
+  "version": "2.2.0",
+  "quick_mode": false,
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "search_encoding": "job permutation + machine assignment with operation-level greedy decoder",
+  "exact_gap_scope": "relaxed micro benchmark: setup times zeroed and maintenance windows removed before CP-SAT; not a gap for the full constrained scenario",
+  "integrated": {
+    "enabled": true,
+    "orders": 12,
+    "material_aware_tuning": true,
+    "delayed_jobs": [
+      "IO-01",
+      "IO-02",
+      "IO-03"
+    ]
+  },
+  "limitations": [
+    "No full operation-sequence chromosome yet; results are heuristic decoder comparisons.",
+    "Workers, tooling and fixtures are not modeled.",
+    "PMC kitting is FIFO weekly allocation, not lot-level ERP pegging."
+  ]
+}

@@ -16,4 +16,5 @@ jobs:
       - run: python -m pip install -r requirements.txt
       - run: python -m pytest -q
       - run: python run_v21_upgrade.py --quick
-      - run: python -m compileall -q src run_project.py tests
+      - run: python run_v22_upgrade.py --quick
+      - run: python -m compileall -q src run_project.py run_v21_upgrade.py run_v22_upgrade.py tests

@@ -67,7 +67,9 @@ class Scenario:
                 if start < machine.availability_start or end <= start or end > machine.availability_end:
                     raise ValueError(f"Invalid maintenance window for {machine.machine_id}")
         for job in self.jobs:
-            if job.release_time < 0 or job.due_date < job.release_time:
+            # A disrupted order can be released after its original due date;
+            # tardiness metrics represent that overdue state.
+            if job.release_time < 0 or job.due_date < 0:
                 raise ValueError(f"Invalid release or due date for {job.job_id}")
             expected_sequence = list(range(1, len(job.operations) + 1))
             actual_sequence = [operation.sequence for operation in job.operations]

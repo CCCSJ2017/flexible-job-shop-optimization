@@ -117,6 +117,7 @@ def tune_greedy_aps(
     scenario: Scenario,
     setup_weights: tuple[float, ...] = (0.05, 0.25, 0.6),
     tardiness_weights: tuple[float, ...] = (1.0, 2.0, 5.0),
+    material_release: dict[str, float] | None = None,
 ) -> tuple[Schedule, dict[str, float], list[dict[str, float]]]:
     """Small deterministic grid search over transparent APS scoring weights."""
 
@@ -131,11 +132,13 @@ def tune_greedy_aps(
             schedule = greedy_aps_schedule(
                 scenario,
                 name="Greedy-APS-Tuned",
+                material_release=material_release,
                 setup_weight=setup_weight,
                 tardiness_weight=tardiness_weight,
             )
             metrics = calculate_metrics(scenario, schedule)
             row = {
+                "material_constrained": material_release is not None,
                 "setup_weight": setup_weight,
                 "tardiness_weight": tardiness_weight,
                 "makespan": metrics.makespan,

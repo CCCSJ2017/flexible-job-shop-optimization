@@ -1,0 +1,5 @@
+﻿experiment,strategy,makespan,total_tardiness,objective
+pmc_kitting,EDD,2505.8280000000004,7234.128000000001,78692.22120000001
+pmc_kitting,Greedy-Kitting,3059.944,8221.804,102046.18059999999
+pmc_kitting,Greedy-Tuned-Kitting,2903.572,5972.773999999999,73593.0492
+pmc_kitting_delay,Greedy-Kitting+120min,3173.4159999999997,8966.171999999997,114054.81639999995
