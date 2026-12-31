@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from dataclasses import replace
 
+from .scheduler import _place_operation
 from .schemas import Job, Schedule, Scenario
 
 
@@ -60,3 +61,45 @@ def schedule_stability(before: Schedule, after: Schedule) -> dict[str, float | i
         "max_abs_start_shift_min": round(max(shifts), 4),
         "mean_abs_start_shift_min": round(sum(shifts) / len(shifts), 4),
     }
+
+
+def replay_fixed_machine_sequences(
+    scenario: Scenario,
+    reference: Schedule,
+    name: str = "Right-shift-fixed-sequence",
+) -> Schedule:
+    """Replay old machine assignments/order under a changed calendar.
+
+    This is a deterministic right-shift-style response: operations keep their
+    machine and relative dispatch order, while maintenance/breakdown windows
+    and precedence constraints may delay them. It is intentionally simpler
+    than full regeneration and represents a stable but potentially less
+    optimized rescheduling strategy.
+    """
+
+    ordered_ids = sorted(
+        reference.operations,
+        key=lambda operation_id: (
+            reference.operations[operation_id].setup_start,
+            reference.operations[operation_id].start,
+            operation_id,
+        ),
+    )
+    scheduled = {}
+    machine_end = {machine.machine_id: machine.availability_start for machine in scenario.machines}
+    machine_last_family: dict[str, str | None] = {
+        machine.machine_id: None for machine in scenario.machines
+    }
+    for operation_id in ordered_ids:
+        old = reference.operations[operation_id]
+        operation = scenario.operation_map[operation_id]
+        placed = _place_operation(
+            scenario,
+            operation,
+            old.machine_id,
+            scheduled,
+            machine_end,
+            machine_last_family,
+        )
+        scheduled[operation_id] = placed
+    return Schedule(name=name, operations=scheduled)

@@ -1,0 +1,5 @@
+﻿strategy,makespan,total_tardiness,objective,objective_gap_vs_cpsat
+CP-SAT,43.0,0.0,41.3,0.0
+EDD,52.0,5.0,96.7,1.3414043583535111
+Greedy-APS,46.0,0.0,42.2,0.02179176755447956
+Hybrid-SA-v2.1,45.0,0.0,41.7,0.009685230024213213

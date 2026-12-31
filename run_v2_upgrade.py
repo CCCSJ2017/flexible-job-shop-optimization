@@ -122,7 +122,7 @@ def main() -> None:
     integrated_summary: dict[str, object] = {"enabled": False}
     if integrated_path.exists():
         orders = pd.read_csv(integrated_path)
-        aps_scenario, mapping = orders_to_scenario(orders)
+        aps_scenario, mapping, _ = orders_to_scenario(orders)
         aps_edd = dispatch_schedule(aps_scenario, rule="EDD")
         aps_greedy = greedy_aps_schedule(aps_scenario)
         integrated_rows = [

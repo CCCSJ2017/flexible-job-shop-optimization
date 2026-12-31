@@ -111,3 +111,41 @@ def greedy_aps_schedule(
         machine_last_family[machine_id] = operation.family
 
     return Schedule(name=name, operations=scheduled)
+
+
+def tune_greedy_aps(
+    scenario: Scenario,
+    setup_weights: tuple[float, ...] = (0.05, 0.25, 0.6),
+    tardiness_weights: tuple[float, ...] = (1.0, 2.0, 5.0),
+) -> tuple[Schedule, dict[str, float], list[dict[str, float]]]:
+    """Small deterministic grid search over transparent APS scoring weights."""
+
+    from .metrics import calculate_metrics
+
+    rows: list[dict[str, float]] = []
+    best_schedule: Schedule | None = None
+    best_metrics = None
+    best_key = float("inf")
+    for setup_weight in setup_weights:
+        for tardiness_weight in tardiness_weights:
+            schedule = greedy_aps_schedule(
+                scenario,
+                name="Greedy-APS-Tuned",
+                setup_weight=setup_weight,
+                tardiness_weight=tardiness_weight,
+            )
+            metrics = calculate_metrics(scenario, schedule)
+            row = {
+                "setup_weight": setup_weight,
+                "tardiness_weight": tardiness_weight,
+                "makespan": metrics.makespan,
+                "total_tardiness": metrics.total_tardiness,
+                "objective": metrics.objective,
+            }
+            rows.append(row)
+            if metrics.objective < best_key:
+                best_key = metrics.objective
+                best_schedule = schedule
+                best_metrics = metrics
+    assert best_schedule is not None and best_metrics is not None
+    return best_schedule, best_metrics.__dict__, rows

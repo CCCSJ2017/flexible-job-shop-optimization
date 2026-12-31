@@ -21,13 +21,16 @@ def orders_to_scenario(
     orders: pd.DataFrame,
     max_orders: int = 12,
     seed: int = 2026,
-) -> tuple[Scenario, dict[str, str]]:
+    quantity_time_scaling: bool = False,
+    standard_batch_size: float = 50.0,
+) -> tuple[Scenario, dict[str, str], dict[str, float]]:
     """Convert weekly PMC orders into a finite FJSP batch scenario.
 
-    Each released production order is modeled as one batch job. Processing
-    times use the existing product-family route template; quantity is retained
-    in the order metadata but is not multiplied because route times represent
-    a production batch in this self-built dataset.
+    Each released production order is modeled as one batch job. By default the
+    route template time represents a standard batch. When
+    ``quantity_time_scaling=True``, duration is scaled by
+    ``quantity / standard_batch_size``; this is a transparent synthetic
+    capacity model rather than measured unit cycle time.
     """
 
     if orders.empty:
@@ -48,14 +51,25 @@ def orders_to_scenario(
 
     jobs: list[Job] = []
     job_to_order: dict[str, str] = {}
+    material_release_by_job: dict[str, float] = {}
     for index, row in enumerate(frame.itertuples(), start=1):
         job_id = f"IO-{index:02d}"
         order_id = _safe_id(row.order_id)
         family = str(getattr(row, "family", "A"))
         if family not in families:
             family = "A"
-        release = max(0.0, (float(row.release_week) - first_week) * WEEK_MINUTES)
+        release_week = float(row.release_week)
+        kitting_week = release_week
+        if hasattr(row, "kitting_ready_week") and pd.notna(row.kitting_ready_week):
+            kitting_week = max(release_week, float(row.kitting_ready_week))
+        release = max(0.0, (kitting_week - first_week) * WEEK_MINUTES)
         due = max(release + 60.0, (float(row.due_week) - first_week) * WEEK_MINUTES)
+        quantity = max(1.0, float(getattr(row, "quantity", standard_batch_size)))
+        quantity_factor = (
+            max(0.2, quantity / standard_batch_size)
+            if quantity_time_scaling
+            else 1.0
+        )
         route = _route_template(family, 0.0)
         operations = tuple(
             Operation(
@@ -64,7 +78,10 @@ def orders_to_scenario(
                 sequence=sequence,
                 operation_name=name,
                 family=family,
-                processing_times={machine: float(duration) for machine, duration in times.items()},
+                processing_times={
+                    machine: float(duration) * quantity_factor
+                    for machine, duration in times.items()
+                },
             )
             for sequence, (name, times) in enumerate(route, start=1)
         )
@@ -78,6 +95,7 @@ def orders_to_scenario(
             )
         )
         job_to_order[job_id] = order_id
+        material_release_by_job[job_id] = release
 
     scenario = Scenario(
         name="Integrated PMC-to-APS production orders",
@@ -87,4 +105,4 @@ def orders_to_scenario(
         setup_times=setup_times,
         seed=seed,
     )
-    return scenario, job_to_order
+    return scenario, job_to_order, material_release_by_job
