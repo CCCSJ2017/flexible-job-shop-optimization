@@ -1,0 +1,48 @@
+{
+  "version": "2.0.0",
+  "data_nature": "self-built FJSP scenario; Brandimarte public benchmark is run separately",
+  "normal_budget": {
+    "iterations": 3000,
+    "restarts": 3,
+    "local_search_rounds": 1
+  },
+  "material_release_min": {
+    "J01": 120.0,
+    "J04": 180.0,
+    "J07": 90.0,
+    "J10": 150.0
+  },
+  "shift_breaks_min": [
+    [
+      120,
+      135
+    ],
+    [
+      360,
+      375
+    ]
+  ],
+  "dynamic_events": [
+    "M02 breakdown 250-370",
+    "rush order RUSH-01 at 300"
+  ],
+  "integrated_pmc_orders": {
+    "enabled": true,
+    "orders": 12,
+    "job_to_order": {
+      "IO-01": "PO-W37-SKU-A01",
+      "IO-02": "PO-W37-SKU-A02",
+      "IO-03": "PO-W37-SKU-B02",
+      "IO-04": "PO-W37-SKU-C01",
+      "IO-05": "PO-W37-SKU-C02",
+      "IO-06": "PO-W37-SKU-C03",
+      "IO-07": "PO-W38-SKU-A01",
+      "IO-08": "PO-W38-SKU-A02",
+      "IO-09": "PO-W38-SKU-B01",
+      "IO-10": "PO-W38-SKU-B02",
+      "IO-11": "PO-W38-SKU-B03",
+      "IO-12": "PO-W38-SKU-C01"
+    }
+  },
+  "public_benchmark_command": "python run_public_fjsp_benchmark.py --iterations 3000 --restarts 3"
+}

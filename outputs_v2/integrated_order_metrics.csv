@@ -1,0 +1,3 @@
+﻿scenario,strategy,layout,makespan,total_tardiness,tardy_jobs,max_tardiness,average_flow_time,total_flow_time,total_setup_time,total_processing_time,overtime,capacity_overload,average_machine_utilization,bottleneck_machine,bottleneck_utilization,objective
+integrated_pmc_orders,EDD,EDD,923.0,61.0,2,38.0,333.75,4005.0,156.0,2044.0,0.0,0.0,0.16442451420029894,M02,0.29955156950672646,1687.85
+integrated_pmc_orders,Greedy-APS,Greedy-APS,857.0,16.0,1,16.0,312.25,3747.0,156.0,2097.0,0.0,0.0,0.16838565022421526,M01,0.2533632286995516,1166.1499999999999

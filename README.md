@@ -4,6 +4,8 @@
 
 主场景使用自建脱敏仿真数据。Brandimarte MK01-MK10 数据放在 `src/fjsp_opt/benchmark_data/brandimarte/`，来源、公开最优值和上下界记录在 `PUBLIC_DATA_SOURCES.md`。
 
+> **v2.0.0 更新：** 使用正常优化预算重跑主场景，新增 Greedy-APS 全局可执行工序解码、班次/物料约束、设备故障/急单动态重排、稳定性指标和 PMC 订单文件集成。公开 Brandimarte 基准仍由独立脚本运行，不与自建主场景混写。详见 [`V2_UPGRADE.md`](V2_UPGRADE.md)。
+
 ## 快速运行
 
 ```bash
